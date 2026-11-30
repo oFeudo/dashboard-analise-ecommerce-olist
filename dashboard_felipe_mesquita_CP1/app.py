@@ -1,6 +1,5 @@
 """
 Dashboard Profissional — Felipe Yamaguchi Mesquita
-Checkpoint 1 | Data Science and Statistical Computing | FIAP
 
 Estrutura:
     1) Quem sou eu
