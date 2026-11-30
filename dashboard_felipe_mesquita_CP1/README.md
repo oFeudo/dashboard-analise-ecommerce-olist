@@ -34,22 +34,6 @@ streamlit run app.py
 ```
 
 O app abrirá em `http://localhost:8501`.
-
-## Como publicar (hospedagem gratuita — Streamlit Community Cloud)
-
-1. Crie um repositório público no GitHub e envie **todo** o conteúdo desta
-   pasta (incluindo `data/` e `assets/`).
-2. Acesse [share.streamlit.io](https://share.streamlit.io) e faça login com
-   sua conta GitHub.
-3. Clique em **"New app"**, selecione o repositório, a branch e o arquivo
-   `app.py`.
-4. Clique em **Deploy**. Em poucos minutos o link público estará disponível
-   (formato `https://seu-app.streamlit.app`).
-5. Copie esse link — ele é o **Entregável 1** do checkpoint.
-
-> Alternativas de hospedagem gratuita: [Render](https://render.com) ou
-> [Hugging Face Spaces](https://huggingface.co/spaces) (usando o SDK Streamlit).
-
 ## Fonte dos dados
 
 - Olist Brazilian E-Commerce Public Dataset (Kaggle) — `olist_customers_dataset.csv`
